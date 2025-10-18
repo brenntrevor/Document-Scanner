@@ -1,0 +1,4 @@
+pymupdf
+python-docx
+python-magic ; sys_platform != 'win32'
+python-magic-bin==0.4.14 ; sys_platform == 'win32'
